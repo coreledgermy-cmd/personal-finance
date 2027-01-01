@@ -1,0 +1,14 @@
+{
+  "name": "簡單記帳 · Personal Ledger",
+  "short_name": "簡單記帳",
+  "description": "簡單、專業、以決策為核心的個人記帳工具",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d151e",
+  "theme_color": "#101923",
+  "lang": "zh-Hant",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
