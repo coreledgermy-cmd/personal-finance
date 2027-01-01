@@ -2,7 +2,7 @@
   "id": "./",
   "name": "簡單記帳 · Personal Ledger",
   "short_name": "簡單記帳",
-  "description": "簡潔首頁、快速記帳的個人財務工具",
+  "description": "簡潔首頁、快速記帳、支出分類分析與帳戶對帳的個人財務工具",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
